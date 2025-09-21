@@ -1,0 +1,118 @@
+body{
+    background:linear-gradient(#232526,#414345);
+    color:white;
+    padding:0;
+    margin: 0;
+    font-family:  Helvetica  Helvetica Arial sans-serif;
+
+}
+
+#div1
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+}
+
+
+#talk-btn,#click{
+    background-color:black;
+    color: white;
+    cursor: pointer;
+    border-radius: 30px;
+    width: 120px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+}
+#click:hover{
+    background:linear-gradient(to right bottom,purple,blue);
+    color: black;
+    border: 2px solid black;
+    color: white;
+    
+}
+#talk-btn:hover{
+    background:linear-gradient(to right bottom,purple,blue);
+    color: black;
+    border: 2px solid black;
+    color: white;
+    
+}
+#menu-btn{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 30px;
+    width: 80px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+}
+#menu-btn:hover{
+    background:linear-gradient(to right bottom,purple,blue);
+    color: black;
+    border: 2px solid black;
+    color: white;
+}
+#div2
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    font-size: x-large;
+    font-weight: bold;
+    margin: 30px;
+    
+}
+
+#name{
+font-family: 'Poppins', sans-serif; /* Unique font */
+      font-size: 50px;
+      color: black;  /* Inner text color */
+      -webkit-text-stroke: 2px white; /* White outline */
+      letter-spacing: 2px;
+}
+#div3
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: center; 
+}
+#sagar{
+    margin-left: 50px;
+    
+}
+#img1
+{
+height: 50px;
+background-color: grey;
+border: 2px solid rgb(248, 244, 244);
+border-radius: 50%;
+margin-left: 20px;
+}
+
+#details
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px;
+    text-align: center;
+    margin-left: 50px;
+}
+#biography
+{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
